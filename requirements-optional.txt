@@ -18,4 +18,4 @@ dashscope>=1.25.0
 odfpy>=1.4.1
 
 # Word 模板渲染（仅 sandbox Dockerfile 中使用，主进程未 import）
-docxtpl>=0.18.0
+docform>=1.1.0
