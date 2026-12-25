@@ -25,7 +25,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 RUN pip install --no-cache-dir \
     python-docx>=0.8.11 \
-    docxtpl>=0.18.0 \
+    docform>=1.1.0 \
     pdfplumber>=0.11.0 \
     pypdf>=4.0.0 \
     openpyxl>=3.0.0 \
